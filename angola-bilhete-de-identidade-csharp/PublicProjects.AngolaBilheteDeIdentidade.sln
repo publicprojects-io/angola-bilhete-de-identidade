@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.AngolaBilheteDeIdentidade", "src\PublicProjects.AngolaBilheteDeIdentidade\PublicProjects.AngolaBilheteDeIdentidade.csproj", "{33E28A76-B02D-5985-9E69-5F09F8808AC8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.AngolaBilheteDeIdentidade.Tests", "tests\PublicProjects.AngolaBilheteDeIdentidade.Tests\PublicProjects.AngolaBilheteDeIdentidade.Tests.csproj", "{71224D65-3EB7-5F92-97B7-0803E0DAA8C6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{33E28A76-B02D-5985-9E69-5F09F8808AC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33E28A76-B02D-5985-9E69-5F09F8808AC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33E28A76-B02D-5985-9E69-5F09F8808AC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33E28A76-B02D-5985-9E69-5F09F8808AC8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71224D65-3EB7-5F92-97B7-0803E0DAA8C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71224D65-3EB7-5F92-97B7-0803E0DAA8C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71224D65-3EB7-5F92-97B7-0803E0DAA8C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71224D65-3EB7-5F92-97B7-0803E0DAA8C6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4BD64420-00DE-5154-B64B-21C6EAEC8341}
+	EndGlobalSection
+EndGlobal
