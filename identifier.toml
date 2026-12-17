@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "angola-bilhete-de-identidade"
+crate = "angola-bilhete-de-identidade"
+owner_team = "publicprojects-io/angola-bilhete-de-identidade-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Angola"
+name_en = "Angola"
+iso = "AO"
+
+[identifier]
+name = "Número do Bilhete de Identidade (BI)"
+name_en = "Identity Card Number (BI)"
+reference_title = "National identification number"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_number"
+description = "Fourteen characters under Law 3/21: a nine-digit sequential number, two alphanumeric characters (in practice the letters of the issuing province, such as LA for Luanda), two version digits and a check digit whose algorithm is not published. A citizen's tax number (NIF) is the same as the BI number."
+where_found = "Printed on the Angolan identity card (Bilhete de Identidade) issued by the national identification services, and used as the tax number on AGT documents."
+format = "Fourteen characters under Law 3/21: a nine-digit sequential number, two alphanumeric characters (in practice the letters of the issuing province, such as LA for Luanda), two version digits and a check digit whose algorithm is not published. A citizen's tax number (NIF) is the same as the BI number."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (research-candidate-identifiers.md)"

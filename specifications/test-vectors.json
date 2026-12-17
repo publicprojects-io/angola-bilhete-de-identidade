@@ -1,0 +1,57 @@
+{
+  "identifier": "angola-bilhete-de-identidade",
+  "crate": "angola-bilhete-de-identidade",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "000000000LA000",
+      "expected": "Ok",
+      "compact": "000000000LA000"
+    },
+    {
+      "id": "TV-2",
+      "input": "000000000LA00",
+      "expected": "Length",
+      "compact": "000000000LA00"
+    },
+    {
+      "id": "TV-3",
+      "input": "00000000ALA000",
+      "expected": "Structure",
+      "compact": "00000000ALA000"
+    },
+    {
+      "id": "TV-4",
+      "input": "000000000LA00A",
+      "expected": "Structure",
+      "compact": "000000000LA00A"
+    },
+    {
+      "id": "TV-5",
+      "input": "12345678901000",
+      "expected": "Ok",
+      "compact": "12345678901000"
+    },
+    {
+      "id": "TV-6",
+      "input": "§00000000LA000",
+      "expected": "Characters",
+      "compact": "§00000000LA000"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "000000000LA000",
+      "compact": "000000000LA000"
+    }
+  ]
+}
