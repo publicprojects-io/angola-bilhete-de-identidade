@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:angola_bilhete_de_identidade, "~> 0.1.0"}
+    {:angola_bilhete_de_identidade, "~> 0.1.1"}
   ]
 end
 ```

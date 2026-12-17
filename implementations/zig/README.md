@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `angola_bilhete_de_identidade`:
 
 ```sh
-zig fetch --save=angola_bilhete_de_identidade https://github.com/publicprojects-io/angola-bilhete-de-identidade/releases/download/implementations/zig/v0.1.0/angola-bilhete-de-identidade-with-zig-0.1.0.tar.gz
+zig fetch --save=angola_bilhete_de_identidade https://github.com/publicprojects-io/angola-bilhete-de-identidade/releases/download/implementations/zig/v0.1.1/angola-bilhete-de-identidade-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

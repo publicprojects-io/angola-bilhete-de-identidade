@@ -1,7 +1,7 @@
 ---
 title: "Identifier: Identity Card Number (BI) (Angola)"
 identifier: angola-bilhete-de-identidade
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

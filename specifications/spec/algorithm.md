@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Identity Card Number (BI) (Angola)"
 identifier: angola-bilhete-de-identidade
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -127,5 +127,5 @@ function is_upper_alnum(s):
 
 ## Source
 
-The reference implementation is section `angola-bilhete-de-identidade` of `generator/defs/angola-bilhete-de-identidade/defs/rust.rs` in the Rust
+The reference implementation is section `angola-bilhete-de-identidade` of `angola-bilhete-de-identidade/defs/rust.rs` in the Rust
 generator, emitted as the crate [`angola-bilhete-de-identidade`](https://github.com/publicprojects-io/angola-bilhete-de-identidade/tree/main/implementations/rust).

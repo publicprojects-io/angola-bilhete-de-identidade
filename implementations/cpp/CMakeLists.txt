@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(angola_bilhete_de_identidade
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Identity Card Number (BI) of Angola"
   HOMEPAGE_URL "https://github.com/publicprojects-io/angola-bilhete-de-identidade/tree/main/implementations/cpp"
   LANGUAGES CXX)

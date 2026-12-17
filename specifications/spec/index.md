@@ -1,7 +1,7 @@
 ---
 title: "Specification: Identity Card Number (BI) (Angola)"
 identifier: angola-bilhete-de-identidade
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Identity Card Number (BI) — Número do Bilhete de Identidade (BI) |
 | Country | Angola, ISO 3166 code `AO` |
 | Slug | `angola-bilhete-de-identidade` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`angola-bilhete-de-identidade`](https://github.com/publicprojects-io/angola-bilhete-de-identidade/tree/main/implementations/rust) (Rust) |
 

@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::angola_bilhe
 include(FetchContent)
 FetchContent_Declare(angola_bilhete_de_identidade
   GIT_REPOSITORY https://github.com/publicprojects-io/angola-bilhete-de-identidade.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(angola_bilhete_de_identidade)
 target_link_libraries(your_target PRIVATE publicprojects::angola_bilhete_de_identidade)

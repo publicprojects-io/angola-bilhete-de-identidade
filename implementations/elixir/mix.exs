@@ -1,7 +1,7 @@
 defmodule PublicProjects.AngolaBilheteDeIdentidade.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/publicprojects-io/angola-bilhete-de-identidade"
   @package_url "https://github.com/publicprojects-io/angola-bilhete-de-identidade/tree/main/implementations/elixir"
 
